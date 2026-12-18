@@ -1,0 +1,1 @@
+import{A as e}from"./primevue-B8hkC0Dr.js";import{M as t,j as n}from"./index-C4kh5ruD.js";function r(r,i,a){let o=n(),s=t(),c=Object.entries(i);return e({get(){let e=o.query[r],t=Array.isArray(e)?e[0]:e;return c.find(([,e])=>e===t)?.[0]??a},set(e){let t={...o.query},n=e===a?void 0:i[e];n===void 0?delete t[r]:t[r]=n,s.replace({query:t,hash:o.hash})}})}export{r as t};
