@@ -1,0 +1,1 @@
+function e(e){switch(e){case`DOWN`:return`down`;case`PLUGIN_MISSING`:return`plugin`;case`UNKNOWN`:return`unknown`;case`PENDING`:return`pending`;default:return`up`}}export{e as t};
